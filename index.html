@@ -4,33 +4,92 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>BEE: Intervention-Adaptive Real-World Reinforcement Learning with Vision-Language-Action Models</title>
-  <meta name="description" content="BEE converts human corrections of a frozen vision-language-action policy into an uncertainty-aware, per-dimension constraint for real-world reinforcement learning.">
+  <meta name="description" content="Accepted at AAAI 2027. BEE learns a residual policy from human corrections to a frozen vision-language-action model. Read the paper and watch the robot experiments.">
   <link rel="canonical" href="https://genie-universal-algorithm.github.io/BEE/">
-  <meta property="og:title" content="BEE: Intervention-Adaptive Real-World RL with Vision-Language-Action Models">
-  <meta property="og:description" content="BEE treats human corrections as a per-dimension constraint on a frozen VLA. 91.2% average success at a matched online-data budget, against 57.5% for RLT and 42.1% for DSRL.">
+  <link rel="alternate" type="application/pdf" href="BEE.pdf" title="BEE preprint">
+  <meta name="citation_title" content="BEE: Intervention-Adaptive Real-World Reinforcement Learning with Vision-Language-Action Models">
+  <meta name="citation_author" content="Zhao, Weihui">
+  <meta name="citation_author" content="Yan, Xiaohan">
+  <meta name="citation_author" content="Wan, Zunian">
+  <meta name="citation_author" content="Du, Xuan">
+  <meta name="citation_author" content="Chi, Zhaozhan">
+  <meta name="citation_author" content="Mao, Jianbo">
+  <meta name="citation_author" content="Wu, Ruipu">
+  <meta name="citation_author" content="Yang, Rushuai">
+  <meta name="citation_author" content="Li, Houlin">
+  <meta name="citation_author" content="Yang, Shukai">
+  <meta name="citation_author" content="Wu, Jing">
+  <meta name="citation_author" content="Yan, Yuxiang">
+  <meta name="citation_author" content="Liu, Yongcheng">
+  <meta name="citation_author" content="Li, Chuankang">
+  <meta name="citation_author" content="Ren, Guanghui">
+  <meta name="citation_author" content="Shan, Wei">
+  <meta name="citation_author" content="Yao, Maoqing">
+  <meta name="citation_publication_date" content="2026/09/23">
+  <meta name="citation_conference_title" content="AAAI Conference on Artificial Intelligence (AAAI 2027)">
+  <meta name="citation_arxiv_id" content="2609.27450">
+  <meta name="citation_pdf_url" content="https://genie-universal-algorithm.github.io/BEE/BEE.pdf">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://genie-universal-algorithm.github.io/BEE/">
+  <meta property="og:title" content="BEE: Intervention-Adaptive Real-World Reinforcement Learning with Vision-Language-Action Models">
+  <meta property="og:description" content="Accepted at AAAI 2027. Read the BEE paper, watch the introduction, and explore the robot experiments.">
   <meta property="og:image" content="https://genie-universal-algorithm.github.io/BEE/assets/overview.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.png" type="image/png">
   <meta name="theme-color" content="#fbfbfc">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "@id": "https://genie-universal-algorithm.github.io/BEE/#paper",
+    "url": "https://genie-universal-algorithm.github.io/BEE/",
+    "mainEntityOfPage": "https://genie-universal-algorithm.github.io/BEE/",
+    "name": "BEE: Intervention-Adaptive Real-World Reinforcement Learning with Vision-Language-Action Models",
+    "headline": "BEE: Intervention-Adaptive Real-World Reinforcement Learning with Vision-Language-Action Models",
+    "image": "https://genie-universal-algorithm.github.io/BEE/assets/overview.png",
+    "author": [
+      {"@type": "Person", "name": "Weihui Zhao"},
+      {"@type": "Person", "name": "Xiaohan Yan"},
+      {"@type": "Person", "name": "Zunian Wan"},
+      {"@type": "Person", "name": "Xuan Du"},
+      {"@type": "Person", "name": "Zhaozhan Chi"},
+      {"@type": "Person", "name": "Jianbo Mao"},
+      {"@type": "Person", "name": "Ruipu Wu"},
+      {"@type": "Person", "name": "Rushuai Yang"},
+      {"@type": "Person", "name": "Houlin Li"},
+      {"@type": "Person", "name": "Shukai Yang"},
+      {"@type": "Person", "name": "Jing Wu"},
+      {"@type": "Person", "name": "Yuxiang Yan"},
+      {"@type": "Person", "name": "Yongcheng Liu"},
+      {"@type": "Person", "name": "Chuankang Li"},
+      {"@type": "Person", "name": "Guanghui Ren"},
+      {"@type": "Person", "name": "Wei Shan"},
+      {"@type": "Person", "name": "Maoqing Yao"}
+    ],
+    "datePublished": "2026-09-23",
+    "creativeWorkStatus": "Accepted at AAAI 2027",
+    "sameAs": "https://arxiv.org/abs/2609.27450"
+  }
+  </script>
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="#top"><img class="bee" src="assets/bee-mark.png" alt="">BEE</a>
     <nav class="site-nav">
-      <a href="#top">BEE</a>
+      <a href="#video">Video</a>
       <a href="https://www.agibot.com/" target="_blank" rel="noopener">AgiBot</a>
       <a href="https://agibot-world.com/" target="_blank" rel="noopener">AgiBot World</a>
     </nav>
   </header>
 
   <main id="top">
-    <header class="hero">
-      <h1 class="wordmark">BEE</h1>
-      <p class="paper-title">Intervention-Adaptive Real-World Reinforcement Learning with Vision-Language-Action Models</p>
+    <header class="hero" id="paper">
+      <h1 class="hero-title">
+        <span class="wordmark">BEE<span class="visually-hidden">:</span></span>
+        <span class="paper-title">Intervention-Adaptive Real-World Reinforcement Learning with Vision-Language-Action Models</span>
+      </h1>
+      <p class="venue"><span class="visually-hidden">Accepted at </span>AAAI 2027</p>
       <p class="authors">
         <span>Weihui Zhao<sup>1,2</sup>, Xiaohan Yan<sup>2,†</sup>, Zunian Wan<sup>2</sup>, Xuan Du<sup>2</sup>, Zhaozhan Chi<sup>2</sup>, Jianbo Mao<sup>2</sup></span>
         <span>Ruipu Wu<sup>2</sup>, Rushuai Yang<sup>2</sup>, Houlin Li<sup>2</sup>, Shukai Yang<sup>2</sup>, Jing Wu<sup>2</sup>, Yuxiang Yan<sup>2</sup></span>
@@ -44,9 +103,21 @@
       </div>
     </header>
 
+    <section id="video" class="intro page" aria-labelledby="intro-title">
+      <div class="intro-heading">
+        <h2 id="intro-title">Video overview</h2>
+        <span>English <span aria-hidden="true">·</span> <time datetime="PT3M50S">3:50</time></span>
+      </div>
+      <video class="hero-video" controls playsinline preload="none" width="1920" height="1080"
+             poster="assets/bee-intro-poster.jpg" aria-label="BEE research introduction in English">
+        <source src="assets/bee-intro.mp4" type="video/mp4">
+        <a href="assets/bee-intro.mp4">Open the introduction video (MP4)</a>
+      </video>
+    </section>
+
     <div class="page" id="overview">
       <figure class="figure hero-figure">
-        <img src="assets/overview.png" width="4384" height="1584" alt="Overview of BEE. A frozen VLA proposes an action chunk. A correction model turns human interventions into a per-dimension constraint, and a residual policy optimizes return subject to that constraint.">
+        <img loading="lazy" decoding="async" src="assets/overview.png" width="4384" height="1584" alt="Overview of BEE. A frozen VLA proposes an action chunk. A correction model turns human interventions into a per-dimension constraint, and a residual policy optimizes return subject to that constraint.">
         <figcaption>During training, a human correction constrains the residual on top of the frozen VLA chunk. At test time only the VLA and the residual run.</figcaption>
       </figure>
     </div>
@@ -112,13 +183,13 @@
         <div class="pair">
           <figure class="figure">
             <div class="plot">
-              <img src="assets/correction-fit.png" width="1652" height="1480" alt="On phone charging, the correction model matches human corrections more closely than the VLA proposal, and its predicted spread follows the human spread on each joint.">
+              <img loading="lazy" decoding="async" src="assets/correction-fit.png" width="1652" height="1480" alt="On phone charging, the correction model matches human corrections more closely than the VLA proposal, and its predicted spread follows the human spread on each joint.">
             </div>
             <figcaption>On phone charging, the predicted correction is closer to the human than the VLA proposal on all seven intervened joints. The predicted spread follows the human spread, which varies by about 3× from the most consistent joint, q2, to the most variable, q7.</figcaption>
           </figure>
           <figure class="figure">
             <div class="plot">
-              <img src="assets/constraint-share.png" width="3338" height="1218" alt="Constraint share across seven joints. A state-wise penalty loads the noisiest joint. The Mahalanobis penalty loads the most consistent joint.">
+              <img loading="lazy" decoding="async" src="assets/constraint-share.png" width="3338" height="1218" alt="Constraint share across seven joints. A state-wise penalty loads the noisiest joint. The Mahalanobis penalty loads the most consistent joint.">
             </div>
             <figcaption>A state-wise squared error gives the largest share to q5, one of the least consistent joints. Weighting by the predicted variance moves that share to q2, cuts the share of q5 by more than half, and leaves q7 with the smallest share.</figcaption>
           </figure>
@@ -139,10 +210,10 @@
             <span class="pill">100%</span>
           </div>
           <div class="frames">
-            <figure class="frame"><img src="assets/tasks/phone-1.jpg" alt="Robot approaching the charger"><figcaption>Approach the charger</figcaption></figure>
-            <figure class="frame"><img src="assets/tasks/phone-2.jpg" alt="Gripper grasping the charger"><figcaption>Grasp the charger</figcaption></figure>
-            <figure class="frame"><img src="assets/tasks/phone-3.jpg" alt="Charger aligned with the socket"><figcaption>Align with the socket</figcaption></figure>
-            <figure class="frame"><img src="assets/tasks/phone-4.jpg" alt="Charger inserted into the socket"><figcaption>Insert the charger</figcaption></figure>
+            <figure class="frame"><img loading="lazy" decoding="async" src="assets/tasks/phone-1.jpg" alt="Robot approaching the charger"><figcaption>Approach the charger</figcaption></figure>
+            <figure class="frame"><img loading="lazy" decoding="async" src="assets/tasks/phone-2.jpg" alt="Gripper grasping the charger"><figcaption>Grasp the charger</figcaption></figure>
+            <figure class="frame"><img loading="lazy" decoding="async" src="assets/tasks/phone-3.jpg" alt="Charger aligned with the socket"><figcaption>Align with the socket</figcaption></figure>
+            <figure class="frame"><img loading="lazy" decoding="async" src="assets/tasks/phone-4.jpg" alt="Charger inserted into the socket"><figcaption>Insert the charger</figcaption></figure>
           </div>
         </article>
 
@@ -153,10 +224,10 @@
             <span class="pill">85%</span>
           </div>
           <div class="frames">
-            <figure class="frame"><img src="assets/tasks/snack-1.jpg" alt="Robot approaching a snack package"><figcaption>Approach the snack</figcaption></figure>
-            <figure class="frame"><img src="assets/tasks/snack-2.jpg" alt="Gripper grasping the snack"><figcaption>Grasp the snack</figcaption></figure>
-            <figure class="frame"><img src="assets/tasks/snack-3.jpg" alt="Snack lifted toward the rack"><figcaption>Lift toward the rack</figcaption></figure>
-            <figure class="frame"><img src="assets/tasks/snack-4.jpg" alt="Snack hanging on the rack"><figcaption>Hang the snack</figcaption></figure>
+            <figure class="frame"><img loading="lazy" decoding="async" src="assets/tasks/snack-1.jpg" alt="Robot approaching a snack package"><figcaption>Approach the snack</figcaption></figure>
+            <figure class="frame"><img loading="lazy" decoding="async" src="assets/tasks/snack-2.jpg" alt="Gripper grasping the snack"><figcaption>Grasp the snack</figcaption></figure>
+            <figure class="frame"><img loading="lazy" decoding="async" src="assets/tasks/snack-3.jpg" alt="Snack lifted toward the rack"><figcaption>Lift toward the rack</figcaption></figure>
+            <figure class="frame"><img loading="lazy" decoding="async" src="assets/tasks/snack-4.jpg" alt="Snack hanging on the rack"><figcaption>Hang the snack</figcaption></figure>
           </div>
         </article>
 
@@ -167,10 +238,10 @@
             <span class="pill">90%</span>
           </div>
           <div class="frames">
-            <figure class="frame"><img src="assets/tasks/cloth-1.jpg" alt="Robot grasping cloth"><figcaption>Grasp the cloth</figcaption></figure>
-            <figure class="frame"><img src="assets/tasks/cloth-2.jpg" alt="Cloth lifted off the table"><figcaption>Lift the cloth</figcaption></figure>
-            <figure class="frame"><img src="assets/tasks/cloth-3.jpg" alt="Cloth moved over the frame"><figcaption>Move over the frame</figcaption></figure>
-            <figure class="frame"><img src="assets/tasks/cloth-4.jpg" alt="Cloth aligned on the frame"><figcaption>Align onto the frame</figcaption></figure>
+            <figure class="frame"><img loading="lazy" decoding="async" src="assets/tasks/cloth-1.jpg" alt="Robot grasping cloth"><figcaption>Grasp the cloth</figcaption></figure>
+            <figure class="frame"><img loading="lazy" decoding="async" src="assets/tasks/cloth-2.jpg" alt="Cloth lifted off the table"><figcaption>Lift the cloth</figcaption></figure>
+            <figure class="frame"><img loading="lazy" decoding="async" src="assets/tasks/cloth-3.jpg" alt="Cloth moved over the frame"><figcaption>Move over the frame</figcaption></figure>
+            <figure class="frame"><img loading="lazy" decoding="async" src="assets/tasks/cloth-4.jpg" alt="Cloth aligned on the frame"><figcaption>Align onto the frame</figcaption></figure>
           </div>
         </article>
 
@@ -181,46 +252,46 @@
             <span class="pill">90%</span>
           </div>
           <div class="frames three">
-            <figure class="frame"><img src="assets/tasks/bowl-1.jpg" alt="Simulated robot grasping a bowl"><figcaption>Grasp the bowl</figcaption></figure>
-            <figure class="frame"><img src="assets/tasks/bowl-2.jpg" alt="Bowl held above the plate"><figcaption>Move above the plate</figcaption></figure>
-            <figure class="frame"><img src="assets/tasks/bowl-4.jpg" alt="Bowl placed on the plate"><figcaption>Place the bowl</figcaption></figure>
+            <figure class="frame"><img loading="lazy" decoding="async" src="assets/tasks/bowl-1.jpg" alt="Simulated robot grasping a bowl"><figcaption>Grasp the bowl</figcaption></figure>
+            <figure class="frame"><img loading="lazy" decoding="async" src="assets/tasks/bowl-2.jpg" alt="Bowl held above the plate"><figcaption>Move above the plate</figcaption></figure>
+            <figure class="frame"><img loading="lazy" decoding="async" src="assets/tasks/bowl-4.jpg" alt="Bowl placed on the plate"><figcaption>Place the bowl</figcaption></figure>
           </div>
         </article>
 
         <h3 class="subhead">BEE Rollouts</h3>
         <div class="rollouts">
           <figure class="figure">
-            <video controls playsinline preload="metadata" poster="assets/phone-charging.jpg">
+            <video controls playsinline preload="none" loading="lazy" poster="assets/phone-charging.jpg">
               <source src="assets/phone-charging.mp4" type="video/mp4">
             </video>
             <figcaption><strong>Phone charging</strong> The left arm lifts the cable. The right arm grasps the charger, aligns it with the socket, and inserts it.</figcaption>
           </figure>
           <figure class="figure">
-            <video controls playsinline preload="metadata" poster="assets/snack-hanging.jpg">
+            <video controls playsinline preload="none" loading="lazy" poster="assets/snack-hanging.jpg">
               <source src="assets/snack-hanging.mp4" type="video/mp4">
             </video>
             <figcaption><strong>Snack hanging</strong> Grasp the deformable package, lift it to the rack, and hang it by the hole.</figcaption>
           </figure>
           <figure class="figure">
-            <video controls playsinline preload="metadata" poster="assets/plug-insertion.jpg">
+            <video controls playsinline preload="none" loading="lazy" poster="assets/plug-insertion.jpg">
               <source src="assets/plug-insertion.mp4" type="video/mp4">
             </video>
             <figcaption><strong>Plug insertion</strong> The arm aligns the plug with the socket and pushes it in.</figcaption>
           </figure>
           <figure class="figure">
-            <video controls playsinline preload="metadata" poster="assets/panel-pressing.jpg">
+            <video controls playsinline preload="none" loading="lazy" poster="assets/panel-pressing.jpg">
               <source src="assets/panel-pressing.mp4" type="video/mp4">
             </video>
             <figcaption><strong>Dual-arm panel pressing</strong> The two arms lower the panel onto the fixture and press it flat.</figcaption>
           </figure>
           <figure class="figure">
-            <video controls playsinline preload="metadata" poster="assets/cloth-aligning.jpg">
+            <video controls playsinline preload="none" loading="lazy" poster="assets/cloth-aligning.jpg">
               <source src="assets/cloth-aligning.mp4" type="video/mp4">
             </video>
             <figcaption><strong>Cloth aligning</strong> Grasp the cloth, lift it over the target frame, and align it onto the frame.</figcaption>
           </figure>
           <figure class="figure">
-            <video controls playsinline preload="metadata" poster="assets/bowl-placing.jpg">
+            <video controls playsinline preload="none" loading="lazy" poster="assets/bowl-placing.jpg">
               <source src="assets/bowl-placing.mp4" type="video/mp4">
             </video>
             <figcaption><strong>Bowl placing</strong> Grasp the bowl, move it above the plate, and place it down. LIBERO-Pro spatial task 9.</figcaption>
@@ -299,13 +370,13 @@
         <div class="charts">
           <figure class="figure">
             <div class="plot">
-              <img src="assets/efficiency.png" width="1080" height="552" alt="Success rate versus online episodes for BEE and RLT on phone charging and snack hanging.">
+              <img loading="lazy" decoding="async" src="assets/efficiency.png" width="1080" height="552" alt="Success rate versus online episodes for BEE and RLT on phone charging and snack hanging.">
             </div>
             <figcaption>On phone charging, BEE reaches the base policy within a few episodes and then stays there. On snack hanging the base policy is 0%, and BEE rises inside the same budget. RLT is below BEE on both.</figcaption>
           </figure>
           <figure class="figure">
             <div class="plot">
-              <img src="assets/ablation.png" width="823" height="608" alt="Ablation of success and intervention rate on phone charging and snack hanging.">
+              <img loading="lazy" decoding="async" src="assets/ablation.png" width="823" height="608" alt="Ablation of success and intervention rate on phone charging and snack hanging.">
             </div>
             <figcaption>On snack hanging, BEE is 85% success and 17% intervention. Without the VLA proposal in the correction model: 15%. Using the raw takeover as the target: 20% success and 55.5% intervention. Without the per-dimension constraint: 30% success and 62.8% intervention. Without the encoder: 60% success. The drop from removing the encoder is smaller than the other three.</figcaption>
           </figure>
@@ -322,9 +393,11 @@
   year   = {2026},
   eprint = {2609.27450},
   archivePrefix = {arXiv},
+  note   = {Accepted at AAAI 2027},
   url    = {https://arxiv.org/abs/2609.27450}
 }</pre>
         <button class="copy" type="button" id="copy">Copy BibTeX</button>
+        <a class="pdf-link" href="BEE.pdf">Read the preprint (PDF)</a>
       </div>
     </section>
   </main>
@@ -349,7 +422,18 @@
       setTimeout(() => { this.textContent = "Copy BibTeX"; }, 1600);
     });
 
-    document.querySelectorAll("video").forEach((video) => {
+    // Load durations near the rollouts so their drag-to-seek interaction is ready in view.
+    const rolloutObserver = "IntersectionObserver" in window ? new IntersectionObserver((entries, observer) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) {
+          entry.target.preload = "metadata";
+          observer.unobserve(entry.target);
+        }
+      }
+    }, { rootMargin: "160px" }) : null;
+
+    document.querySelectorAll(".rollouts video").forEach((video) => {
+      rolloutObserver?.observe(video);
       let dragging = false;
       const fraction = (event) => {
         const rect = video.getBoundingClientRect();
